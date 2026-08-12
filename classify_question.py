@@ -216,11 +216,12 @@ builder.add_edge(
 
 graph = builder.compile()
 
-
+question = input("Enter your question: ").split()
 result = graph.invoke({
-    "question": "Who is Cristiano Ronaldo?",
+    "question": question,
     "category": "",
     "answer": ""
 })
 
+print(result["category"])
 print(result["answer"])
